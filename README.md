@@ -121,10 +121,9 @@ Workflow `.github/workflows/deploy.yml`:
 3. `actions/deploy-pages` publikuje na GitHub Pages.
 
 Wymagane jednorazowo w repozytorium: **Settings → Pages → Source: GitHub Actions**.
-Token workflowu nie ma uprawnień do utworzenia strony Pages (wymaga to roli admina),
-więc pierwsze włączenie musi zrobić właściciel repozytorium. Do tego czasu workflow
-buduje grę, emituje ostrzeżenie i pomija deploy (main pozostaje zielony). Po włączeniu
-Pages uruchom workflow ponownie — kolejne pushe do `main` wdrażają automatycznie.
+Strona jest już włączona — działa pod adresem
+**https://woojos.github.io/tower-defence/**. Każdy push do `main` wystawia nową
+wersję; workflow można też uruchomić ręcznie przez `workflow_dispatch`.
 
 `vite.config.ts` używa `base: './'`, więc build działa zarówno pod
 `https://<user>.github.io/tower-defence/`, jak i pod domeną własną.
