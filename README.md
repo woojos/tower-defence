@@ -121,10 +121,9 @@ Workflow `.github/workflows/deploy.yml`:
 3. `actions/deploy-pages` publikuje na GitHub Pages.
 
 Wymagane jednorazowo w repozytorium: **Settings → Pages → Source: GitHub Actions**.
-Workflow próbuje włączyć Pages automatycznie (`configure-pages` z `enablement: true`);
-jeśli polityka organizacji na to nie pozwoli, ustaw źródło ręcznie i uruchom workflow
-ponownie. Każdy push do `main` wystawia nową wersję; można też uruchomić ręcznie przez
-`workflow_dispatch`.
+Token workflowu nie ma uprawnień do utworzenia strony Pages (wymaga to roli admina),
+więc pierwsze włączenie musi zrobić właściciel repozytorium. Potem każdy push do
+`main` wystawia nową wersję; można też uruchomić ręcznie przez `workflow_dispatch`.
 
 `vite.config.ts` używa `base: './'`, więc build działa zarówno pod
 `https://<user>.github.io/tower-defence/`, jak i pod domeną własną.
