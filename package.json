@@ -1,0 +1,20 @@
+{
+  "name": "tactical-tower-defense",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Tactical Tower Defense — browser roguelite tower defense for PC and Google TV",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "pixi.js": "^8.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.1.5"
+  }
+}
